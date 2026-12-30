@@ -1,203 +1,92 @@
-# ♟️ Xeque-Bomb 0.2.0
+# Xeque-Bomba 💣♟️
 
-**Xadrez com uma reviravolta explosiva.**
+**Xadrez com campo minado.** Um jogo para Windows e Linux em que o tabuleiro esconde minas: além de atacar o rei adversário, você precisa descobrir onde é seguro pisar.
 
-Xeque-Bomb combina o xadrez tradicional com mecânicas de minas escondidas, estratégia e multiplayer entre computadores. Jogue partidas clássicas, desafie amigos ou explore modos completamente diferentes.
+Joga-se direto entre os computadores (rede local, Radmin VPN ou ZeroTier) ou sozinho contra o bot. Sem site, sem navegador e sem instalação.
 
-Disponível para **Windows e Linux (64 bits)**.
+## Objetivo
 
----
+Dar **xeque-mate** no rei adversário sem perder suas peças nas minas. Os números revelados mostram quantas minas há ao redor de cada casa: use a lógica do campo minado para planejar os lances e arrumar armadilhas.
 
-## ✨ Novidades da versão 0.2.0
+## Modos
 
-- Interface renovada com identidade visual roxa.
-- Sistema de perfis com nomes permanentes.
-- Estatísticas, conquistas e histórico de partidas.
-- Sistema de Elo e selo GM.
-- Emojis dentro do jogo.
-- Busca automática de salas.
-- Convites para partidas multiplayer.
-- Personalização com 8 tabuleiros e 8 conjuntos de peças.
-- 4 opções de tamanho para o tabuleiro e peças.
-- Conjuntos especiais, incluindo Duelo, Kids, Reykjavík 72 e Mármore & Ouro.
+| Modo | Jogadores | Como é |
+|---|---|---|
+| **Xeque-Bomba** | 2, ou 1 contra bot | Xadrez com minas escondidas |
+| **Xadrez clássico** | 2, ou 1 contra bot | Xadrez tradicional |
+| **Campo minado cooperativo** | 2 a 4 | Todos abrem o mesmo campo, em turnos, até limpar as casas seguras |
 
-### 🎮 Modos de jogo
+## Novidades da versão 3.5
 
-**Xadrez clássico**
-- Experiência tradicional de xadrez.
-- Regras clássicas e partidas competitivas.
+- **Conjunto Low Poly 3D:** tabuleiro em perspectiva com peças em 3D (usados sempre juntos).
+- **Jogo bem mais fluido:** arrastar peças ficou muito mais leve.
+- **Jogar contra bot**, com dificuldade de 100 a 3000 (são níveis, não Elo medido; não vale Elo nem conquista).
+- **Partidas salvas:** salve no fim e reveja lance por lance no perfil.
+- **Pré-lances** e, no xadrez clássico, **setas** e marcação de casas.
+- **Efeitos sonoros** e nova animação de explosão.
+- Novos tabuleiros e conjuntos de peças: Duelo, Kids, Reykjavík 72, Mármore & Ouro, wollyXD (gatos) e Rubi.
+- Código de sala no campo cooperativo.
 
-**Xeque-Bomb**
-- Xadrez com minas escondidas.
-- Cada movimento pode esconder uma surpresa.
-- Estratégia, dedução e cuidado são essenciais.
+Também tem: perfil com nome próprio, Elo por modalidade, conquistas, estatísticas e selo **GM** com conjunto exclusivo para quem chegar a 2500 de Elo.
 
-**Campo minado cooperativo**
-- De 2 a 4 jogadores.
-- Trabalho em equipe para revelar todas as casas seguras.
-- Turnos de até 5 minutos.
-- Suporte para até 1000 bombas.
+## Baixar e executar
 
----
-
-## 💻 Downloads
-
-Acesse a seção de Releases para baixar a versão mais recente.
-
-- **Windows:** Xeque-Bomb.exe
-- **Linux:** Xeque-Bomb
-
-[Baixar Xeque-Bomb](../../releases/latest)
-
----
-
-## 📥 Como instalar
+Baixe o arquivo **Xeque-Bomba-para-amigos.zip** e extraia **tudo** (não abra o jogo de dentro do ZIP).
 
 ### Windows 10/11 (64 bits)
 
-1. Baixe o arquivo ZIP.
-2. Extraia todo o conteúdo.
-3. Entre na pasta `Windows`.
-4. Abra `iniciar.bat` ou `Xeque-Bomb.exe`.
+Dê dois cliques em `Windows\Xeque-Bomb.exe` (ou em `Windows\iniciar.bat`).
 
-**Aviso:** como o executável não possui assinatura digital, o Windows SmartScreen pode exibir um aviso de segurança.
+O programa não tem assinatura digital. Se o SmartScreen aparecer, clique em **Mais informações → Executar assim mesmo**.
 
 ### Linux (64 bits)
 
-Compatível com distribuições como Ubuntu, Linux Mint, Debian e Fedora.
-
-1. Baixe e extraia o ZIP.
-2. Abra a pasta `Linux`.
-3. Abra o terminal nessa pasta.
-4. Execute:
-
-```bash
-chmod +x Xeque-Bomb iniciar.sh
-./iniciar.sh
+```sh
+cd Xeque-Bomb/Linux
+chmod +x iniciar.sh Xeque-Bomb
+bash iniciar.sh
 ```
 
-É necessário um ambiente gráfico com X11 ou Wayland com XWayland.
+Precisa de sessão gráfica X11 ou Wayland com XWayland. Para ter som: `pw-play`, `paplay` ou `aplay` (pacote `alsa-utils`).
 
----
+## Jogar com um amigo
 
-## 🌐 Multiplayer
+Os dois precisam usar a **mesma versão**.
 
-Jogue com amigos através de uma conexão entre computadores.
+1. Fiquem na mesma rede local, ou criem uma rede virtual:
+   - **[Radmin VPN](https://www.radmin-vpn.com/)** (só Windows): um cria a rede e o outro entra com o nome e a senha.
+   - **[ZeroTier](https://www.zerotier.com/download/)** (Windows e Linux): criem uma rede em my.zerotier.com, entrem nela e autorizem os aparelhos.
+2. Quem vai hospedar: **Criar sala**, escolha as opções e clique em **Copiar convite**.
+3. O outro: **Entrar em sala → Colar convite → Conectar**.
+4. O anfitrião clica em **Iniciar partida**.
 
-O Xeque-Bomb oferece suporte a:
-- Radmin VPN (Windows).
-- ZeroTier (Windows e Linux).
-- Rede local (LAN).
+### Firewall
 
-**Importante:** os jogadores precisam utilizar a mesma versão do jogo.
+Só o anfitrião precisa liberar a porta **47615/TCP**. No Windows, clique em **Permitir acesso** e marque redes privadas e públicas. No Linux com ufw: `sudo ufw allow 47615/tcp`.
 
-### Como jogar com amigos
+### Contas e Elo (opcional)
 
-**1. Conectem-se à mesma rede**
+Para nomes únicos e Elo oficial, **um** jogador ativa em Configurações **Ligar neste PC: sim** (porta **47617/TCP**) e mantém o jogo aberto. Os outros digitam o IP dele e clicam em **Conectar ao servidor**. Sem isso, o perfil e o Elo ficam só no seu computador.
 
-Escolham uma solução de rede virtual ou utilizem uma rede local.
+## Controles
 
-**2. Criem uma sala**
-
-No menu, selecione `Criar sala`, escolha o modo de jogo e configure as opções.
-
-**3. Compartilhem o convite**
-
-Utilizem a opção `Copiar convite` para compartilhar os dados da sala.
-
-**4. Entrem na partida**
-
-O outro jogador deve selecionar `Entrar em sala`, inserir o convite e conectar-se.
-
-**5. Iniciem o jogo**
-
-Quando todos estiverem conectados, o anfitrião poderá iniciar a partida.
-
-### Portas de conexão
-
-| Porta | Protocolo | Finalidade |
-|---|---|---|
-| 47615 | TCP | Partidas multiplayer |
-| 47616 | UDP | Busca automática de salas |
-| 47617 | TCP | Servidor de contas e Elo |
-
-Normalmente, é necessário liberar as portas correspondentes no firewall do computador anfitrião.
-
-Com uma VPN, não é necessário configurar redirecionamento de portas no roteador.
-
-### Servidor de contas e Elo
-
-O jogo permite utilizar um computador como servidor de contas.
-
-Com esse recurso:
-- Os nomes dos jogadores são compartilhados.
-- O Elo é centralizado.
-- O histórico oficial é sincronizado.
-- O selo GM é associado ao perfil oficial.
-
-Para utilizar esse recurso, um computador deve manter o jogo aberto e ativar a opção `Ligar neste PC` nas configurações.
-
-Os demais jogadores devem inserir o IP virtual desse computador e selecionar `Conectar ao servidor`.
-
-Sem o servidor, os perfis e resultados permanecem locais e provisórios.
-
----
-
-## 💣 Regras do Xeque-Bomb
-
-- As minas aparecem em casas vazias no início da partida.
-- Uma casa segura revela a quantidade de minas vizinhas.
-- Casas com zero minas vizinhas são reveladas automaticamente.
-- Uma peça que entra em uma mina é destruída.
-- O rei não pode ser destruído: ele desarma a mina.
-- Uma jogada que deixaria o próprio rei em xeque é recusada.
-- Os destaques de movimentos não revelam a localização das minas.
-- As regras tradicionais de empate do xadrez também são aplicadas.
-
-### Controles
-
-| Ação | Controle |
+| Ação | Como |
 |---|---|
-| Mover peças | Clique ou arraste |
-| Bandeira | Botão direito |
-| Inverter tabuleiro | F |
-| Cancelar ação | Esc |
+| Mover peça | Clicar ou arrastar |
+| Bandeira (Xeque-Bomba e cooperativo) | Botão direito |
+| Seta ou destaque (clássico) | Arrastar ou clicar com o botão direito |
+| Inverter o tabuleiro | **F** |
+| Cancelar pré-lances e setas | **Esc** |
 
----
+## Regras das minas
 
-## 🔄 Atualizações
+- As minas começam em casas vazias, nas fileiras 3 a 6.
+- Casa segura mostra quantas minas existem ao redor.
+- Peça que pisa em uma mina é destruída, e a casa fica segura depois.
+- **O rei nunca explode:** ele desarma a mina.
+- Se a explosão deixaria seu próprio rei em xeque, a jogada é recusada.
+- Os destaques de lances não revelam onde estão as minas.
 
-Para atualizar o jogo:
+## Segurança
 
-1. Baixe a versão mais recente na página de Releases.
-2. Extraia o novo arquivo ZIP.
-3. Substitua a pasta antiga pelos novos arquivos.
-
-Seus perfis e preferências são armazenados separadamente da pasta do jogo.
-
-**Atenção:** faça cópias de segurança dos seus dados antes de atualizações importantes.
-
----
-
-## 🔒 Segurança e conexão
-
-O computador anfitrião controla as partidas multiplayer e valida os movimentos.
-
-A conexão do jogo não possui criptografia própria. Ao utilizar Radmin VPN ou ZeroTier, o tráfego passa pela proteção da rede virtual correspondente.
-
-O computador utilizado como servidor de contas também deve ser protegido e mantido sob controle de alguém confiável.
-
----
-
-## 📌 Próximos recursos
-
-Alguns recursos ainda não estão disponíveis:
-
-- Sistema de amigos.
-- Desafios entre jogadores.
-
-Novidades e melhorias poderão ser adicionadas nas próximas versões.
-
----
-
-**Xeque-Bomb — o xadrez nunca foi tão imprevisível.**
+O computador do anfitrião comanda a partida e não envia ao convidado a posição das minas escondidas. A conexão do jogo não é criptografada por si só, então jogue com pessoas de confiança.
