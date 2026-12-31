@@ -32,6 +32,15 @@ Precisa de ambiente gráfico (X11, ou Wayland com XWayland). Para ter som: `pw-p
 
 Para jogar com um amigo, os dois precisam da **mesma versão**. As regras estão no menu **Como jogar**, dentro do jogo.
 
+### 3.8
+
+- Três bots exclusivos no xadrez clássico, cada um só na sua modalidade:
+  - **Classical:** Magnus Carlsen (posicional e forte em finais)
+  - **Blitz:** Hikaru Nakamura (agressivo e imprevisível)
+  - **Rapid:** Pedro Cardoso (nível intermediário, gosta de ganhar material)
+- Escolha na criação da sala: jogar contra outra pessoa, contra um bot por Elo ou contra o bot da modalidade.
+- Os bots são personagens do jogo, sem ligação oficial com os jogadores citados.
+
 ### 3.7
 
 - Modalidades do xadrez clássico:
